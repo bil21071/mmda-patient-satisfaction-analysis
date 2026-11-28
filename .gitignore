@@ -1,0 +1,5 @@
+# Data files are not published (course-provided dataset)
+data/*.csv
+*.sav
+*.zip
+.DS_Store
